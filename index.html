@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-
+scale=1.0">
+    <title>Mi Tienda Virtual</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="#" style="text-decoration: none;"><h1>ShopYou</h1></a>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Ofertas</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="banner">
+        <h2>¡Ofertas de temporada!</h2>
+        <p>Hasta 50% de descuento en productos seleccionados.</p>
+        <button>Ver más</button>
+    </section>
+    <main class="productos">
+        <div class="producto" data-id="1">
+            <img src="img/audifonos.jpg" alt="Producto 1">
+            <h3>Audífonos Inalámbricos</h3>
+            <p>$120.000</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto" data-id="2">
+            <img src="img/mouse.webp" alt="Producto 2">
+            <h3>Mouse Gamer RGB</h3>
+            <p>$80.000</p>
+            <button>Comprar</button>
+        </div>
+        <div class="producto" data-id="3">
+            <img src="img/teclado.jpg" alt="Producto 3">
+            <h3>Teclado Mecánico</h3>
+            <p>$150.000</p>
+            <button>Comprar</button>
+        </div>
+    </main>
+    <footer>
+        <p>© 2025 ShopYou | Todos los derechos reservados</p>
+    </footer>
+
+</body>
+
+<script>
+    const productos = document.querySelectorAll(".producto");
+    productos.forEach(prod => {
+        prod.addEventListener("click", () => {
+            const id = prod.getAttribute("data-id");
+            window.location.href = `producto.html?id=${id}`;
+        });
+    });
+</script>
+
+
+</html>
